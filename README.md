@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/repo-logo.svg" alt="sched_brs logo" width="100%">
+</p>
+
 # Bounded Responsiveness Scheduler (BRS)
 
 Artifact repository for the paper *"Practical Bounded Responsiveness
