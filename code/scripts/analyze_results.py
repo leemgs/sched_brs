@@ -49,9 +49,10 @@ def summarize(rows):
         cfs_p95 = summary["cfs"].get("p95_latency")
         brs_p95 = summary["brs"].get("p95_latency")
         if cfs_p95 and brs_p95 is not None and cfs_p95 > 0:
+            fairness = summary["brs"]["fairness_jain"]
             summary["_brs_vs_cfs"] = {
                 "p95_reduction_pct": round(100.0 * (cfs_p95 - brs_p95) / cfs_p95, 2),
-                "fairness_floor_ok": bool(summary["brs"].get("fairness_jain", 0) >= 0.96),
+                "fairness_floor_ok": fairness >= 0.96 if fairness is not None else None,
             }
     return summary
 

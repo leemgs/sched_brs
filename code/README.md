@@ -130,7 +130,9 @@ fairness/starvation guardrail and an aging (starvation-shield) force-promotion
   12k steps; `run_all.sh` emits CSVs to `results/`.
 - `scripts/`
   - `analyze_results.py` — per-workload P95 (interactive/all/background),
-    Jain, starvation, and BRS-vs-CFS P95 reduction.
+    Jain, starvation, and BRS-vs-CFS P95 reduction. If Jain fairness is
+    unavailable in a partial CSV, the fairness-floor flag is JSON null
+    (unknown), not a measured pass or fail.
   - `doe_sweep.py` — Section IV-I 5×5 DOE, surrogate fits (Eq. 4/5) with R²,
     held-out validation, and the closed-form Lagrangian optimum (Eq. 6).
   - `gen_synth.py` — Section V-C synthetic 500k-token dataset (log-normal

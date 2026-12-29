@@ -33,7 +33,7 @@ code/
 │   └── run_all.sh        #   -> results/*.csv
 ├── scripts/              # analyze_results.py, doe_sweep.py, log_adaptation.py, gen_synth.py,
 │                         #   run_gui_redraw.sh (placeholder)
-├── tests/test_bounds.py  # unit/regression tests (13 tests)
+├── tests/                # simulator bounds and CSV analysis regression tests
 ├── ci/run_tests.sh       # full pipeline: compile, tests, benchmarks, analysis, DOE, traces, dataset
 ├── kernel_patches/       # sched_brs.patch (single illustrative diff)
 ├── kernel_patches_mvp/   # 0000..0008 illustrative patch series + README
