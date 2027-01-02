@@ -18,6 +18,8 @@ Linux kernel patch sketches.
 
 ## Repository layout
 
+📊 **Visual guide:** [docs/README.md](docs/README.md) — BRS evaluation dashboard, mechanism diagram, fairness/energy charts and adversarial-gaming figure.
+
 | Folder    | Description                                                                                     |
 | --------- | ----------------------------------------------------------------------------------------------- |
 | `paper/`  | Camera-ready paper (`main.pdf`) and its LaTeX source (`main.tex` + section files, IEEEtran).    |
